@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+void inputAndShow() { // ฟังก์ชันสำหรับรับและแสดงผลคะแนน
+    int math, physics, chemistry;
+
+    // รับค่าคะแนนจากผู้ใช้
+    printf("Enter Math: ");
+    scanf("%d", &math);
+
+    printf("Enter Physics: ");
+    scanf("%d", &physics);
+
+    printf("Enter Chemistry: ");
+    scanf("%d", &chemistry);
+
+    // แสดงผลลัพธ์
+    printf("Scores: Math = %d, Physics = %d, Chemistry = %d\n", math, physics, chemistry);
+}
+
+int main() {
+    // เรียกใช้งานฟังก์ชัน
+    inputAndShow();
+
+    return 0;
+}
